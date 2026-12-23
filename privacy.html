@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy | The World by Aria</title>
+<meta name="description" content="what happens to your info when you visit theworldbyaria.com">
+<link rel="canonical" href="https://theworldbyaria.com/privacy.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: 'Caveat Brush'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/caveat-brush.woff2) format('woff2'); }
+@font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 600 900; font-display: swap; src: url(fonts/fraunces.woff2) format('woff2'); }
+@font-face { font-family: 'Instrument Serif'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/instrument-serif.woff2) format('woff2'); }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/nunito.woff2) format('woff2'); }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 800; font-display: swap; src: url(fonts/nunito.woff2) format('woff2'); }
+:root{
+--wall:#F4EED9;--grid:rgba(200,205,140,.42);--mat:#EFE3C8;--edge:#DCCBA6;--paper:#FBF4E4;--ink:#4A3324;--soft:#725742;--moss:#5A6332;--line:#E0D0B2;
+--sky:#FAEDBB;--frame:#FBF4E4;--fline:#DCCBA6;--sill:#EFE0C0;--lf:#8B9650;--lf2:#5A6332;--sun:1;--night:0;--key:#FBF4E4;--side:#DCCBA6;--glow:none;--petal:#FFFDF6;--gv:rgba(122,134,62,.3);
+--title:"Fraunces",Georgia,serif;--serif:"Instrument Serif",Georgia,serif;--sans:"Nunito",system-ui,sans-serif;--hand:"Caveat Brush",cursive;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--wall:#2A2019;--grid:rgba(200,205,140,.09);--mat:#3A2C22;--edge:#1F1712;--paper:#4A392C;--ink:#F5EBD7;--soft:#DBCAB1;--moss:#D3D89C;--line:#6B5542;--sky:#3C4127;--frame:#6B5542;--fline:#55412F;--sill:#7A6350;--lf:#6E7840;--lf2:#535C30;--sun:0;--night:1;--key:#5E4938;--side:#231A14;--glow:0 0 14px rgba(245,224,154,.55);--petal:#EFE3C8;--gv:rgba(74,82,36,.34);color-scheme:dark}}
+:root[data-theme=dark]{--wall:#2A2019;--grid:rgba(200,205,140,.09);--mat:#3A2C22;--edge:#1F1712;--paper:#4A392C;--ink:#F5EBD7;--soft:#DBCAB1;--moss:#D3D89C;--line:#6B5542;--sky:#3C4127;--frame:#6B5542;--fline:#55412F;--sill:#7A6350;--lf:#6E7840;--lf2:#535C30;--sun:0;--night:1;--key:#5E4938;--side:#231A14;--glow:0 0 14px rgba(245,224,154,.55);--petal:#EFE3C8;--gv:rgba(74,82,36,.34);color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;color:var(--ink);font:600 17px/1.5 var(--sans);background-color:var(--wall);background-image:linear-gradient(90deg,var(--grid) 50%,transparent 50%),linear-gradient(var(--grid) 50%,transparent 50%);background-size:40px 40px}
+main{width:min(560px,100% - 36px);margin:0 auto;padding:28px 0 48px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--moss);outline-offset:3px;border-radius:4px}
+.back{display:inline-block;background:var(--paper);padding:10px 16px;border-radius:99px;font-weight:800;text-decoration:none}
+article{margin-top:18px;background:var(--paper);border-radius:6px;padding:28px 24px 26px;box-shadow:0 3px 0 var(--edge)}
+h1{margin:0;font:900 44px/1 var(--title);font-variation-settings:"SOFT" 100;letter-spacing:-.035em;color:var(--moss)}
+p{margin:16px 0 0}
+.date{font-size:15px;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="./">back to my page</a>
+<article>
+<h1>privacy</h1>
+<p>this page is just a few buttons. i don't collect your info here, and i don't use ads or tracking.</p>
+<p>the page is hosted on GitHub, which logs visitors' IP addresses for security. you can read <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+<p>if you tap the window, your browser remembers if you picked day or night. that stays on your device.</p>
+<p>my habit tracker and my emails are on Gumroad. if you sign up, Gumroad keeps your email address so i can write to you, and you can unsubscribe anytime. here's <a href="https://gumroad.com/privacy">Gumroad's privacy policy</a>.</p>
+<p>my cat café app is on itch.io, and here's <a href="https://itch.io/docs/legal/privacy-policy">itch.io's privacy policy</a>.</p>
+<p>questions? message me <a href="https://www.instagram.com/theworldbyaria/">on Instagram</a>&nbsp;🤍</p>
+<p class="date">last updated December 23, 2026</p>
+</article>
+</main>
+<script>(function(){var t=null;try{t=localStorage.getItem("theme")}catch(e){}if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)})();</script>
+</body>
+</html>
