@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The World by Aria</title>
+<meta name="description" content="i make fun stuff that makes my life easier. find my habit tracker, my cat café app and my emails here.">
+<meta property="og:title" content="The World by Aria">
+<meta property="og:description" content="i make fun stuff that makes my life easier 🤍">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://theworldbyaria.com/">
+<meta property="og:image" content="https://theworldbyaria.com/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://theworldbyaria.com/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Fraunces:opsz,wght,SOFT@9..144,600..900,100&family=Instrument+Serif&family=Nunito:wght@600;800&display=swap">
+<style>
+:root{
+--wall:#F4EED9;--grid:rgba(200,205,140,.42);--mat:#EFE3C8;--edge:#DCCBA6;--paper:#FBF4E4;--ink:#4A3324;--soft:#725742;--moss:#5A6332;--line:#E0D0B2;
+--sky:#FAEDBB;--frame:#FBF4E4;--fline:#DCCBA6;--sill:#EFE0C0;--lf:#8B9650;--lf2:#5A6332;--sun:1;--night:0;--key:#FBF4E4;--side:#DCCBA6;--glow:none;--petal:#FFFDF6;--gv:rgba(122,134,62,.3);
+--title:"Fraunces",Georgia,serif;--serif:"Instrument Serif",Georgia,serif;--sans:"Nunito",system-ui,sans-serif;--hand:"Caveat Brush",cursive;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--wall:#2A2019;--grid:rgba(200,205,140,.09);--mat:#3A2C22;--edge:#1F1712;--paper:#4A392C;--ink:#F5EBD7;--soft:#DBCAB1;--moss:#D3D89C;--line:#6B5542;--sky:#3C4127;--frame:#6B5542;--fline:#55412F;--sill:#7A6350;--lf:#6E7840;--lf2:#535C30;--sun:0;--night:1;--key:#5E4938;--side:#231A14;--glow:0 0 14px rgba(245,224,154,.55);--petal:#EFE3C8;--gv:rgba(74,82,36,.34);color-scheme:dark}}
+:root[data-theme=dark]{--wall:#2A2019;--grid:rgba(200,205,140,.09);--mat:#3A2C22;--edge:#1F1712;--paper:#4A392C;--ink:#F5EBD7;--soft:#DBCAB1;--moss:#D3D89C;--line:#6B5542;--sky:#3C4127;--frame:#6B5542;--fline:#55412F;--sill:#7A6350;--lf:#6E7840;--lf2:#535C30;--sun:0;--night:1;--key:#5E4938;--side:#231A14;--glow:0 0 14px rgba(245,224,154,.55);--petal:#EFE3C8;--gv:rgba(74,82,36,.34);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--mat);-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);font:600 16px/1.45 var(--sans);-webkit-font-smoothing:antialiased}
+h1,p,ul{margin:0;padding:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--moss);outline-offset:4px;border-radius:14px}
+.wall{background-color:var(--wall);background-image:linear-gradient(90deg,var(--grid) 50%,transparent 50%),linear-gradient(var(--grid) 50%,transparent 50%);background-size:40px 40px;border-bottom:12px solid var(--edge);transition:background-color .5s}
+.say,.links{width:min(460px,100% - 36px);margin-inline:auto}
+.say{padding-top:20px}
+h1{font:900 clamp(56px,18.6vw,86px)/.86 var(--title);font-variation-settings:"SOFT" 100;letter-spacing:-.045em;color:#5A6332;paint-order:stroke fill;-webkit-text-stroke:10px #FBF4E4;stroke-linejoin:round;filter:drop-shadow(0 3px 4px rgba(74,51,36,.28))}
+h1{position:relative;z-index:1;pointer-events:none}
+h1 span{display:block}
+.desk{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:16px;align-items:end;margin-top:-10px}
+.bio{align-self:center;background:var(--paper);padding:14px 16px 16px;border-radius:4px;font:400 23px/1.14 var(--serif);box-shadow:0 2px 0 var(--line);transform:rotate(-1.5deg);text-wrap:balance}
+.scene{position:relative;padding-bottom:0}
+.win{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+svg{display:block;width:100%;height:auto;overflow:visible}
+.scene .vase{position:absolute;left:-17%;bottom:0;width:36%;pointer-events:none}
+.tip{position:absolute;right:4%;bottom:17%;font:400 17px/1 var(--hand);color:var(--moss);background:var(--paper);padding:4px 8px 5px;border-radius:4px;transform:rotate(-3deg);pointer-events:none}
+.frame{fill:var(--frame)}.win>svg>.frame:first-of-type{stroke:var(--fline);stroke-width:2}
+.sky{fill:var(--sky)}.sill{fill:var(--sill)}.lf{fill:var(--lf)}.lf2{fill:var(--lf2)}
+.tw,.stem{fill:none;stroke:var(--lf2);stroke-width:4;stroke-linecap:round}
+.sun{fill:#F0C96A;opacity:var(--sun);transform:translateY(calc((1 - var(--sun))*120px))}
+.night{opacity:var(--night);transform:translateY(calc((1 - var(--night))*-60px))}
+.moon{fill:#F5E09A}.bite{fill:var(--sky)}.star{fill:#F5E09A}
+.pt{fill:var(--petal)}.pc{fill:#E8907C}.ct{fill:#E3B94F}.vb{fill:#DDE0AE}.gv{fill:var(--gv)}.rim{fill:#C8CD8C}
+
+.links{padding:18px 0 22px}
+ul{list-style:none;display:grid;gap:12px}
+.key{display:grid;grid-template-columns:60px minmax(0,1fr);gap:16px;align-items:center;min-height:88px;padding:12px 18px 21px 14px;border-radius:20px;background:var(--key);box-shadow:inset 0 -9px 0 var(--side),inset 0 0 0 1px var(--fline),0 3px 0 rgba(74,51,36,.12);text-decoration:none;-webkit-tap-highlight-color:transparent}
+.key b{display:block;font:800 23px/1.1 var(--title);font-variation-settings:"SOFT" 100;letter-spacing:-.02em;text-shadow:var(--glow)}
+.key small{display:block;margin-top:3px;font:600 15px/1.3 var(--sans);color:var(--soft)}
+.pic{width:60px;height:60px;border-radius:14px;overflow:hidden;background:#DDE0AE;display:grid;place-items:center;color:#4A3324}
+.pic img{display:block;width:100%;height:100%;object-fit:cover}
+.pic svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pic .plant{width:92px;height:92px;stroke:none}
+.pic .cat{width:52px;height:52px;stroke:#4A3324}
+.peach{background:#F6D1B8}
+.butter{background:#F5E09A}
+.main .key{grid-template-columns:92px minmax(0,1fr);min-height:118px;background:#E9A877;--side:#C98655;--fline:#C98655;color:#4A3324}
+.main .key b{font-size:27px;text-shadow:none}.main .key small{color:#4A3324;font-size:16px}
+.main .pic{width:92px;height:92px}
+.key:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.key:active{transform:translateY(5px);box-shadow:inset 0 -4px 0 var(--side),inset 0 0 0 1px var(--fline);padding-bottom:16px;padding-top:17px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 20px;margin-top:20px;color:var(--soft)}
+footer p{font:400 23px/1.2 var(--hand);color:var(--moss)}
+footer a{padding:12px 0}
+@media(prefers-reduced-motion:no-preference){.sun,.night{transition:opacity .5s,transform .7s cubic-bezier(.3,.9,.3,1)}.sky,.bite,.frame,.lf,.lf2{transition:fill .5s}.key{transition:transform .08s,box-shadow .08s}}
+@media(min-width:860px){
+body{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:100vh}
+.wall{border-bottom:0;border-right:14px solid var(--edge);display:grid;align-items:center;background-size:48px 48px}
+.say{width:min(520px,100% - 64px);padding:40px 0}
+main{display:grid;align-items:center}
+h1{font-size:clamp(76px,9.4vw,124px);-webkit-text-stroke-width:14px}
+.desk{margin-top:28px;gap:36px}.bio{font-size:28px}.tip{font-size:21px}
+}
+</style>
+</head>
+<body>
+<header class="wall"><div class="say">
+<h1><span>the world</span><span>by aria</span></h1>
+<div class="desk">
+<p class="bio">i make fun stuff that makes my life easier&nbsp;🤍</p>
+<div class="scene"><button class="win" id="win" type="button" aria-label="Switch to night"><svg viewBox="0 0 400 400" aria-hidden="true">
+<defs><clipPath id="pane"><rect x="26" y="26" width="348" height="322" rx="10"></rect></clipPath></defs>
+<rect class="frame" x="8" y="8" width="384" height="358" rx="20"></rect>
+<g clip-path="url(#pane)"><rect class="sky" x="26" y="26" width="348" height="322"></rect>
+<g class="night"><circle class="star" cx="70" cy="60" r="3"></circle><circle class="star" cx="150" cy="38" r="2"></circle><circle class="star" cx="168" cy="110" r="2.5"></circle><circle class="star" cx="60" cy="250" r="2"></circle><circle class="star" cx="130" cy="300" r="3"></circle><circle class="star" cx="240" cy="60" r="2"></circle><circle class="star" cx="330" cy="180" r="2.5"></circle><circle class="star" cx="250" cy="320" r="2"></circle><circle class="moon" cx="118" cy="190" r="42"></circle><circle class="bite" cx="138" cy="178" r="36"></circle></g>
+<circle class="sun" cx="118" cy="190" r="42"></circle><path class="tw" d="M410 40 L385 45 L359 51 L333 55 L308 59 L283 65 L257 67 L231 66 L205 65 L179 63"></path><path class="lf2" transform="translate(385 45) rotate(115)" d="M0 0C9.25 -11.84 27.75 -11.1 37 0C27.75 11.1 9.25 11.84 0 0z"></path><path class="lf" transform="translate(359 51) rotate(224)" d="M0 0C10.75 -13.76 32.25 -12.9 43 0C32.25 12.9 10.75 13.76 0 0z"></path><path class="lf" transform="translate(333 55) rotate(118)" d="M0 0C9.25 -11.84 27.75 -11.1 37 0C27.75 11.1 9.25 11.84 0 0z"></path><path class="lf2" transform="translate(308 59) rotate(219)" d="M0 0C11.0 -14.08 33.0 -13.2 44 0C33.0 13.2 11.0 14.08 0 0z"></path><path class="lf" transform="translate(283 65) rotate(123)" d="M0 0C12.0 -15.36 36.0 -14.399999999999999 48 0C36.0 14.399999999999999 12.0 15.36 0 0z"></path><path class="lf" transform="translate(257 67) rotate(236)" d="M0 0C9.0 -11.52 27.0 -10.799999999999999 36 0C27.0 10.799999999999999 9.0 11.52 0 0z"></path><path class="lf2" transform="translate(231 66) rotate(130)" d="M0 0C11.0 -14.08 33.0 -13.2 44 0C33.0 13.2 11.0 14.08 0 0z"></path><path class="lf" transform="translate(205 65) rotate(235)" d="M0 0C12.0 -15.36 36.0 -14.399999999999999 48 0C36.0 14.399999999999999 12.0 15.36 0 0z"></path><path class="lf" transform="translate(179 63) rotate(129)" d="M0 0C9.25 -11.84 27.75 -11.1 37 0C27.75 11.1 9.25 11.84 0 0z"></path><path class="tw" d="M-6 120 L19 128 L44 136 L69 142 L93 151 L118 160 L142 169 L165 180"></path><path class="lf2" transform="translate(19 128) rotate(-35)" d="M0 0C12.5 -16.0 37.5 -15.0 50 0C37.5 15.0 12.5 16.0 0 0z"></path><path class="lf" transform="translate(44 136) rotate(66)" d="M0 0C11.5 -14.72 34.5 -13.799999999999999 46 0C34.5 13.799999999999999 11.5 14.72 0 0z"></path><path class="lf" transform="translate(69 142) rotate(-32)" d="M0 0C12.0 -15.36 36.0 -14.399999999999999 48 0C36.0 14.399999999999999 12.0 15.36 0 0z"></path><path class="lf2" transform="translate(93 151) rotate(72)" d="M0 0C9.5 -12.16 28.5 -11.4 38 0C28.5 11.4 9.5 12.16 0 0z"></path><path class="lf" transform="translate(118 160) rotate(-32)" d="M0 0C11.5 -14.72 34.5 -13.799999999999999 46 0C34.5 13.799999999999999 11.5 14.72 0 0z"></path><path class="lf" transform="translate(142 169) rotate(79)" d="M0 0C12.25 -15.68 36.75 -14.7 49 0C36.75 14.7 12.25 15.68 0 0z"></path><path class="lf2" transform="translate(165 180) rotate(-18)" d="M0 0C10.25 -13.120000000000001 30.75 -12.299999999999999 41 0C30.75 12.299999999999999 10.25 13.120000000000001 0 0z"></path><path class="tw" d="M420 250 L394 245 L369 242 L343 239 L317 234 L292 230 L266 227 L240 221 L216 212"></path><path class="lf2" transform="translate(394 245) rotate(135)" d="M0 0C11.25 -14.4 33.75 -13.5 45 0C33.75 13.5 11.25 14.4 0 0z"></path><path class="lf" transform="translate(369 242) rotate(240)" d="M0 0C10.5 -13.44 31.5 -12.6 42 0C31.5 12.6 10.5 13.44 0 0z"></path><path class="lf" transform="translate(343 239) rotate(138)" d="M0 0C9.5 -12.16 28.5 -11.4 38 0C28.5 11.4 9.5 12.16 0 0z"></path><path class="lf2" transform="translate(317 234) rotate(241)" d="M0 0C10.0 -12.8 30.0 -12.0 40 0C30.0 12.0 10.0 12.8 0 0z"></path><path class="lf" transform="translate(292 230) rotate(134)" d="M0 0C12.5 -16.0 37.5 -15.0 50 0C37.5 15.0 12.5 16.0 0 0z"></path><path class="lf" transform="translate(266 227) rotate(245)" d="M0 0C11.0 -14.08 33.0 -13.2 44 0C33.0 13.2 11.0 14.08 0 0z"></path><path class="lf2" transform="translate(240 221) rotate(148)" d="M0 0C9.0 -11.52 27.0 -10.799999999999999 36 0C27.0 10.799999999999999 9.0 11.52 0 0z"></path><path class="lf" transform="translate(216 212) rotate(260)" d="M0 0C11.25 -14.4 33.75 -13.5 45 0C33.75 13.5 11.25 14.4 0 0z"></path></g>
+<rect class="frame" x="193" y="20" width="14" height="332"></rect><rect class="frame" x="20" y="180" width="360" height="14"></rect>
+<rect class="sill" x="0" y="352" width="400" height="30" rx="8"></rect></svg></button>
+<svg class="vase" viewBox="0 0 240 380" aria-hidden="true"><defs><clipPath id="vz"><path d="M72 206C74 238 34 262 34 308C34 352 66 378 120 378C174 378 206 352 206 308C206 262 166 238 168 206z"></path></clipPath></defs>
+<path class="stem" d="M112 215C104 160 84 130 62 92"></path><path class="stem" d="M120 215C122 150 124 110 126 58"></path><path class="stem" d="M130 215C140 170 164 150 186 122"></path><path class="lf" transform="translate(98 170) rotate(205)" d="M0 0C12.0 -15.36 36.0 -14.399999999999999 48 0C36.0 14.399999999999999 12.0 15.36 0 0z"></path><path class="lf" transform="translate(142 176) rotate(-20)" d="M0 0C11.5 -14.72 34.5 -13.799999999999999 46 0C34.5 13.799999999999999 11.5 14.72 0 0z"></path><path class="lf2" transform="translate(122 120) rotate(-32)" d="M0 0C10.0 -12.8 30.0 -12.0 40 0C30.0 12.0 10.0 12.8 0 0z"></path>
+<g transform="translate(60 88) rotate(8)"><ellipse class="pt" cx="0" cy="-28.5" rx="10.6" ry="19.3" transform="rotate(0.0)"></ellipse><ellipse class="pt" cx="0" cy="-28.5" rx="10.6" ry="19.3" transform="rotate(36.0)"></ellipse><ellipse class="pt" cx="0" cy="-28.5" rx="10.6" ry="19.3" transform="rotate(72.0)"></ellipse><ellipse class="pt" cx="0" cy="-28.5" rx="10.6" ry="19.3" transform="rotate(108.0)"></ellipse><ellipse class="pt" cx="0" cy="-28.5" rx="10.6" ry="19.3" transform="rotate(144.0)"></ellipse><ellipse class="pt" cx="0" cy="-28.5" rx="10.6" ry="19.3" transform="rotate(180.0)"></ellipse><ellipse class="pt" cx="0" cy="-28.5" rx="10.6" ry="19.3" transform="rotate(216.0)"></ellipse><ellipse class="pt" cx="0" cy="-28.5" rx="10.6" ry="19.3" transform="rotate(252.0)"></ellipse><ellipse class="pt" cx="0" cy="-28.5" rx="10.6" ry="19.3" transform="rotate(288.0)"></ellipse><ellipse class="pt" cx="0" cy="-28.5" rx="10.6" ry="19.3" transform="rotate(324.0)"></ellipse><circle class="ct" r="12.4"></circle></g><g transform="translate(128 52) rotate(0)"><ellipse class="pt" cx="0" cy="-32.2" rx="12.0" ry="21.8" transform="rotate(0.0)"></ellipse><ellipse class="pt" cx="0" cy="-32.2" rx="12.0" ry="21.8" transform="rotate(32.7)"></ellipse><ellipse class="pt" cx="0" cy="-32.2" rx="12.0" ry="21.8" transform="rotate(65.5)"></ellipse><ellipse class="pt" cx="0" cy="-32.2" rx="12.0" ry="21.8" transform="rotate(98.2)"></ellipse><ellipse class="pt" cx="0" cy="-32.2" rx="12.0" ry="21.8" transform="rotate(130.9)"></ellipse><ellipse class="pt" cx="0" cy="-32.2" rx="12.0" ry="21.8" transform="rotate(163.6)"></ellipse><ellipse class="pt" cx="0" cy="-32.2" rx="12.0" ry="21.8" transform="rotate(196.4)"></ellipse><ellipse class="pt" cx="0" cy="-32.2" rx="12.0" ry="21.8" transform="rotate(229.1)"></ellipse><ellipse class="pt" cx="0" cy="-32.2" rx="12.0" ry="21.8" transform="rotate(261.8)"></ellipse><ellipse class="pt" cx="0" cy="-32.2" rx="12.0" ry="21.8" transform="rotate(294.5)"></ellipse><ellipse class="pt" cx="0" cy="-32.2" rx="12.0" ry="21.8" transform="rotate(327.3)"></ellipse><circle class="ct" r="14.0"></circle></g><g transform="translate(190 118) rotate(14)"><ellipse class="pc" cx="0" cy="-24.8" rx="9.2" ry="16.8" transform="rotate(0.0)"></ellipse><ellipse class="pc" cx="0" cy="-24.8" rx="9.2" ry="16.8" transform="rotate(72.0)"></ellipse><ellipse class="pc" cx="0" cy="-24.8" rx="9.2" ry="16.8" transform="rotate(144.0)"></ellipse><ellipse class="pc" cx="0" cy="-24.8" rx="9.2" ry="16.8" transform="rotate(216.0)"></ellipse><ellipse class="pc" cx="0" cy="-24.8" rx="9.2" ry="16.8" transform="rotate(288.0)"></ellipse><circle class="ct" r="10.8"></circle></g>
+<path class="vb" d="M72 206C74 238 34 262 34 308C34 352 66 378 120 378C174 378 206 352 206 308C206 262 166 238 168 206z"></path><g clip-path="url(#vz)"><rect class="gv" x="28" y="200" width="16" height="180"></rect><rect class="gv" x="60" y="200" width="16" height="180"></rect><rect class="gv" x="92" y="200" width="16" height="180"></rect><rect class="gv" x="124" y="200" width="16" height="180"></rect><rect class="gv" x="156" y="200" width="16" height="180"></rect><rect class="gv" x="188" y="200" width="16" height="180"></rect><rect class="gv" x="20" y="204" width="200" height="16"></rect><rect class="gv" x="20" y="236" width="200" height="16"></rect><rect class="gv" x="20" y="268" width="200" height="16"></rect><rect class="gv" x="20" y="300" width="200" height="16"></rect><rect class="gv" x="20" y="332" width="200" height="16"></rect><rect class="gv" x="20" y="364" width="200" height="16"></rect></g><rect class="rim" x="64" y="198" width="112" height="16" rx="8"></rect></svg>
+<span class="tip" id="tip" aria-hidden="true">tap for night</span></div>
+</div>
+</div></header>
+<main><div class="links">
+<ul>
+<li class="main"><a class="key" href="https://theworldbyaria.gumroad.com/l/bloom-habit-tracker"><span class="pic"><svg class="plant" viewBox="0 0 92 92" aria-hidden="true"><g fill="none" stroke="#5A6332" stroke-width="3.500" stroke-linecap="round"><path d="M46 62C45 50 47 38 46 28"/></g><path fill="#8B9650" d="M46 54C34 54 25 47 23 36c12 0 21 7 23 18z"/><path fill="#5A6332" d="M46 47c1-11 9-18 21-19 0 12-8 19-21 19z"/><g fill="#FFFDF6"><ellipse cx="46" cy="14" rx="4.500" ry="8" transform="rotate(0 46 22)"/><ellipse cx="46" cy="14" rx="4.500" ry="8" transform="rotate(60 46 22)"/><ellipse cx="46" cy="14" rx="4.500" ry="8" transform="rotate(120 46 22)"/><ellipse cx="46" cy="14" rx="4.500" ry="8" transform="rotate(180 46 22)"/><ellipse cx="46" cy="14" rx="4.500" ry="8" transform="rotate(240 46 22)"/><ellipse cx="46" cy="14" rx="4.500" ry="8" transform="rotate(300 46 22)"/></g><circle cx="46" cy="22" r="4.500" fill="#E3B94F"/><path fill="#E8907C" d="M29 62h34l-4 21a4 4 0 0 1-4 3H37a4 4 0 0 1-4-3z"/><rect x="26" y="58" width="40" height="9" rx="4" fill="#C9705D"/></svg></span><span><b>my 2027 habit tracker</b><small>free google sheets template</small></span></a></li>
+<li><a class="key" href="https://theworldbyaria.itch.io/cat-cafe"><span class="pic peach"><svg class="cat" viewBox="0 0 60 60" aria-hidden="true"><path fill="#FFFAF0" d="M12 32 13 11c0-2 2-3 4-1l9 7h8l9-7c2-2 4-1 4 1l1 21c0 12-8 19-18 19s-18-7-18-19z"/><path fill="#F0A35B" stroke="none" d="M12.500 27 13 11c0-2 2-3 4-1l9 7c0 7-5 11-13.500 10zM47.500 27 47 11c0-2-2-3-4-1l-9 7c0 7 5 11 13.500 10z"/><path d="M12 32 13 11c0-2 2-3 4-1l9 7h8l9-7c2-2 4-1 4 1l1 21c0 12-8 19-18 19s-18-7-18-19zM19 34q3-4 6 0M35 34q3-4 6 0M26 39q2 3 4 0q2 3 4 0"/><path stroke="#E8907C" stroke-width="4" d="M17 40h1M42 40h1"/></svg></span><span><b>my cat café app</b><small>free for mac and windows</small></span></a></li>
+<li><a class="key" href="https://theworldbyaria.gumroad.com/subscribe"><span class="pic butter"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 8h24v17H4zM4.500 9 16 18 27.500 9"/></svg></span><span><b>get my emails</b><small>when there's something new</small></span></a></li>
+</ul>
+<footer><p>thanks for stopping by 🤍</p><a href="https://www.instagram.com/theworldbyaria/">Instagram</a></footer>
+</div></main>
+<script>
+(function(){
+var root=document.documentElement,win=document.getElementById("win"),tip=document.getElementById("tip"),mq=matchMedia("(prefers-color-scheme: dark)"),saved=null;
+function show(t){root.setAttribute("data-theme",t);var d=t==="dark";win.setAttribute("aria-label",d?"Switch to day":"Switch to night");tip.textContent=d?"tap for day":"tap for night";}
+try{saved=localStorage.getItem("theme");}catch(e){}
+show(saved==="dark"||saved==="light"?saved:mq.matches?"dark":"light");
+win.addEventListener("click",function(){var t=root.getAttribute("data-theme")==="dark"?"light":"dark";show(t);try{localStorage.setItem("theme",t);}catch(e){}});
+})();
+</script>
+</body>
+</html>
