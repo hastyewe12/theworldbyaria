@@ -13,10 +13,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://theworldbyaria.com/">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Fraunces:opsz,wght,SOFT@9..144,600..900,100&family=Instrument+Serif&family=Nunito:wght@600;800&display=swap">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face { font-family: 'Caveat Brush'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/caveat-brush.woff2) format('woff2'); }
+@font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 600 900; font-display: swap; src: url(fonts/fraunces.woff2) format('woff2'); }
+@font-face { font-family: 'Instrument Serif'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/instrument-serif.woff2) format('woff2'); }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/nunito.woff2) format('woff2'); }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 800; font-display: swap; src: url(fonts/nunito.woff2) format('woff2'); }
 :root{
 --wall:#F4EED9;--grid:rgba(200,205,140,.42);--mat:#EFE3C8;--edge:#DCCBA6;--paper:#FBF4E4;--ink:#4A3324;--soft:#725742;--moss:#5A6332;--line:#E0D0B2;
 --sky:#FAEDBB;--frame:#FBF4E4;--fline:#DCCBA6;--sill:#EFE0C0;--lf:#8B9650;--lf2:#5A6332;--sun:1;--night:0;--key:#FBF4E4;--side:#DCCBA6;--glow:none;--petal:#FFFDF6;--gv:rgba(122,134,62,.3);
@@ -69,6 +72,7 @@ ul{list-style:none;display:grid;gap:12px}
 .key:active{transform:translateY(5px);box-shadow:inset 0 -4px 0 var(--side),inset 0 0 0 1px var(--fline);padding-bottom:16px;padding-top:17px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 20px;margin-top:20px;color:var(--soft)}
 footer p{font:400 23px/1.2 var(--hand);color:var(--moss)}
+footer nav{display:flex;gap:18px}
 footer a{padding:12px 0}
 @media(prefers-reduced-motion:no-preference){.sun,.night{transition:opacity .5s,transform .7s cubic-bezier(.3,.9,.3,1)}.sky,.bite,.frame,.lf,.lf2{transition:fill .5s}.key{transition:transform .08s,box-shadow .08s}}
 @media(min-width:860px){
@@ -107,7 +111,7 @@ h1{font-size:clamp(76px,9.4vw,124px);-webkit-text-stroke-width:14px}
 <li><a class="key" href="https://theworldbyaria.itch.io/cat-cafe"><span class="pic peach"><svg class="cat" viewBox="0 0 60 60" aria-hidden="true"><path fill="#FFFAF0" d="M12 32 13 11c0-2 2-3 4-1l9 7h8l9-7c2-2 4-1 4 1l1 21c0 12-8 19-18 19s-18-7-18-19z"/><path fill="#F0A35B" stroke="none" d="M12.500 27 13 11c0-2 2-3 4-1l9 7c0 7-5 11-13.500 10zM47.500 27 47 11c0-2-2-3-4-1l-9 7c0 7 5 11 13.500 10z"/><path d="M12 32 13 11c0-2 2-3 4-1l9 7h8l9-7c2-2 4-1 4 1l1 21c0 12-8 19-18 19s-18-7-18-19zM19 34q3-4 6 0M35 34q3-4 6 0M26 39q2 3 4 0q2 3 4 0"/><path stroke="#E8907C" stroke-width="4" d="M17 40h1M42 40h1"/></svg></span><span><b>my cat café app</b><small>free for mac and windows</small></span></a></li>
 <li><a class="key" href="https://theworldbyaria.gumroad.com/subscribe"><span class="pic butter"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 8h24v17H4zM4.500 9 16 18 27.500 9"/></svg></span><span><b>get my emails</b><small>when there's something new</small></span></a></li>
 </ul>
-<footer><p>thanks for stopping by 🤍</p><a href="https://www.instagram.com/theworldbyaria/">Instagram</a></footer>
+<footer><p>thanks for stopping by 🤍</p><nav><a href="https://www.instagram.com/theworldbyaria/">Instagram</a></nav></footer>
 </div></main>
 <script>
 (function(){
